@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"e:\\\\FPT-LEARN\\\\Term9\\\\SEP\\\\Auction-MonoRepo\" -Force | Where-Object {$_.Name -match 'docker|compose|readme'})",
+      "PowerShell(Get-ChildItem -Path \"e:\\\\FPT-LEARN\\\\Term9\\\\SEP\\\\Auction-MonoRepo\\\\BE\" -Recurse -Force | Where-Object {$_.Name -match 'docker|compose'} | Select-Object FullName)",
+      "Bash(grep -iA1 \"role\\\\|category\")",
+      "Bash(docker compose *)",
+      "Bash(docker exec *)",
+      "Read(//root/**)",
+      "Read(//root/.local/share/**)",
+      "Read(//mnt/c/Users/**)",
+      "Bash(ls -d workspace*/)",
+      "Bash(find . -maxdepth 3 -name \"data-sources.json\" -o -maxdepth 3 -name \"credentials-config.json\")",
+      "Bash(xxd /mnt/c/Users/Acer/AppData/Roaming/DBeaverData/workspace6/General/.dbeaver/credentials-config.json)",
+      "Bash(openssl enc *)",
+      "Bash(tasklist.exe)",
+      "Bash(cp __TRACKED_VAR__/data-sources.json __TRACKED_VAR__/data-sources.json.claudebak)",
+      "Bash(cp __TRACKED_VAR__/credentials-config.json __TRACKED_VAR__/credentials-config.json.claudebak)",
+      "Bash(powershell.exe -NoProfile -Command 'Get-Service | Where-Object {$_.Name -like '\\\\''*SQL*'\\\\'' -and $_.Status -eq '\\\\''Running'\\\\''} | Select-Object Name,Status | Format-Table -AutoSize')",
+      "Bash(taskkill.exe /F /IM dbeaver.exe)",
+      "Bash(cmd.exe /c start \"\" \"dbeaver.exe\")",
+      "Bash(powershell.exe -NoProfile -Command \"sqlcmd -S localhost,1434 -U sa -P 'YourStrong@Passw0rd' -C -Q 'SELECT @@SERVERNAME AS srv, DB_NAME\\(\\) AS db'\")",
+      "Bash(powershell.exe -NoProfile -Command \"sqlcmd -S localhost,1433 -U sa -P 'YourStrong@Passw0rd' -C -Q 'SELECT @@SERVERNAME AS srv'\")",
+      "Bash(ip -4 addr show eth0)",
+      "Bash(curl -s -X POST http://localhost:5112/Login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@auction.vn\",\"password\":\"123456\"}')",
+      "Bash(curl -s -X POST http://localhost:5112/LoginUser -H \"Content-Type: application/json\" -d '{\"email\":\"admin@auction.vn\",\"password\":\"123456\"}')",
+      "Bash(curl -s -X POST http://localhost:5112/LoginUser/Login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@auction.vn\",\"password\":\"123456\"}')",
+      "Bash(curl -s -X POST http://localhost:5112/api/LoginUser/Login -H \"Content-Type: application/json\" -d '{\"Email\":\"admin@auction.vn\",\"Password\":\"123456\"}')",
+      "Bash(./database/seed.sh)",
+      "Bash(curl -s -X POST http://localhost:5112/api/LoginUser/Login -H \"Content-Type: application/json\" -d '{\"Email\":\"staff@auction.vn\",\"Password\":\"123456\"}')",
+      "Bash(python3 -)",
+      "Bash(curl -s -i -X POST http://localhost:5112/api/LoginUser/Login -H \"Content-Type: application/json\" -d '{\"Email\":\"staff@auction.vn\",\"Password\":\"123456\"}')",
+      "Bash(chmod +x dev-s3-endpoint.sh)",
+      "Bash(./dev-s3-endpoint.sh)"
+    ],
+    "additionalDirectories": [
+      "/mnt/c/Users/Acer/AppData/Roaming/DBeaverData/workspace6/General/.dbeaver"
+    ]
+  }
+}

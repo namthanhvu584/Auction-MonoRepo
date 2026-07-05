@@ -1,0 +1,96 @@
+/* Custom styles for AuctionRoundDetail components */
+
+/* Custom Table Styles */
+.custom-table .ant-table-thead > tr > th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  border: none;
+}
+
+.custom-table .ant-table-thead > tr > th::before {
+  display: none;
+}
+
+/* Removed table row hover effects to reduce visual distraction */
+.custom-table .ant-table-tbody > tr.bg-green-50 > td {
+  background: #f0fdf4 !important;
+}
+
+/* Custom Tabs Styles */
+.custom-tabs .ant-tabs-tab {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.custom-tabs .ant-tabs-tab-active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+}
+
+.custom-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: white !important;
+}
+
+/* Removed card hover effects to reduce visual distraction */
+.ant-card {
+  transition: none;
+}
+
+/* Progress Bar Custom Colors */
+.ant-progress-bg {
+  transition: all 0.3s ease;
+}
+
+/* Simplified button animations - removed lifting effect */
+.ant-btn {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Badge Pulse Animation */
+.ant-badge-status-processing {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(24, 144, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0);
+  }
+}
+
+/* Loading States */
+.loading-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .custom-table {
+    font-size: 14px;
+  }
+  
+  .ant-statistic-title {
+    font-size: 12px;
+  }
+  
+  .ant-statistic-content {
+    font-size: 18px;
+  }
+}
